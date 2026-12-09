@@ -3,7 +3,7 @@
 Companion material for **Section 4.17 – Density-functional theory and the Kohn–Sham idea** of the
 *Solid State Theory* lecture, used with **Problem sheet 9**.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USER/solid-state-dft/blob/main/dft_with_dftk.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gbusin/solid-state-dft/blob/main/dft_with_dftk.ipynb)
 
 The notebook `dft_with_dftk.ipynb` runs real Kohn–Sham calculations with the Julia package
 [DFTK](https://docs.dftk.org):
@@ -25,7 +25,7 @@ The notebook `dft_with_dftk.ipynb` runs real Kohn–Sham calculations with the J
 ### Option 2: Your own computer
 Install Julia ≥ 1.10 (e.g. with [juliaup](https://github.com/JuliaLang/juliaup)), then
 ```bash
-git clone https://github.com/YOUR-GITHUB-USER/solid-state-dft.git
+git clone https://github.com/gbusin/solid-state-dft.git
 cd solid-state-dft
 julia --project=. -e "using Pkg; Pkg.instantiate()"
 julia --project=. -e "using IJulia; notebook(dir=pwd())"
