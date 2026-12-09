@@ -48,5 +48,5 @@ The problem sheet and the tutor solutions are distributed separately as PDFs.
   Converged production calculations need larger cutoffs and denser k-grids; problem H1.3 explores this.
 
 ## Credits
-Notebook, problem sheet and solutions created by Claude Opus 5.5 (Anthropic).
+Notebook, problem sheet and solutions created with the assistance of Claude Opus 5.5 (Anthropic).
 The calculations use [DFTK](https://docs.dftk.org) by the JuliaMolSim community.
