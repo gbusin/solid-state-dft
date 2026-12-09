@@ -45,4 +45,8 @@ The problem sheet and the tutor solutions are distributed separately as PDFs.
 * Pseudopotentials: GTH LDA (`cp2k.nc.sr.lda.v0_1.largecore.gth` from PseudoPotentialData.jl),
   4 valence electrons for Si and 3 for Al. They are downloaded automatically on first use.
 * The default parameters are chosen so that the whole notebook runs in roughly 15 minutes on Colab.
-  Converged production calculations need larger cutoffs and denser k-grids; problem H1.4 explores this.
+  Converged production calculations need larger cutoffs and denser k-grids; problem H1.3 explores this.
+
+## Credits
+Notebook, problem sheet and solutions created by Claude Opus 5.5 (Anthropic).
+The calculations use [DFTK](https://docs.dftk.org) by the JuliaMolSim community.
