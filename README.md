@@ -18,8 +18,9 @@ The notebook `dft_with_dftk.ipynb` runs real Kohn–Sham calculations with the J
 
 ### Option 1: Google Colab (nothing to install)
 1. Click the *Open in Colab* badge above.
-2. **Runtime → Change runtime type → Julia** (Colab's Julia runtime uses Julia 1.10).
-3. **Runtime → Run all.** The first cell installs and precompiles DFTK, which takes about 5–10 minutes.
+2. **Runtime → Change runtime type → Julia**.
+3. **Runtime → Run all.** The first cell installs and compiles DFTK in its own environment. On Colab's
+   free machines this takes about 15 minutes, so start it right away; the later cells are fast.
    After a runtime restart, run the first two cells again.
 
 ### Option 2: Your own computer
@@ -44,7 +45,8 @@ The problem sheet and the tutor solutions are distributed separately as PDFs.
 * Hartree atomic units throughout (1 Ha = 27.211 eV, 1 bohr = 0.529 Å).
 * Pseudopotentials: GTH LDA (`cp2k.nc.sr.lda.v0_1.largecore.gth` from PseudoPotentialData.jl),
   4 valence electrons for Si and 3 for Al. They are downloaded automatically on first use.
-* The default parameters are chosen so that the whole notebook runs in roughly 15 minutes on Colab.
+* The default parameters are chosen so that the whole notebook runs in roughly 15 minutes on Colab
+  (after the one-time installation).
   Converged production calculations need larger cutoffs and denser k-grids; problem H1.3 explores this.
 
 ## Credits
